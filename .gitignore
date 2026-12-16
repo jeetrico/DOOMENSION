@@ -1,0 +1,38 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated audio cache
+.audio_cache/
+
+# Generated screenshots
+doomension_*.png
+doomify_*.png
+
+# Previous update instructions
+AUTOMATIC_PLAYLIST.txt
+PAUSE_RESUME.txt
+VIDEO_ORIENTATION.txt
+README_CUSTOM.txt
+README_DOOMENSION.txt
+START_DOOMIFY.bat
+
+# Editor and system files
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.zip
+*.log
+*.tmp
+
+# Private configuration
+.env
+.env.*
